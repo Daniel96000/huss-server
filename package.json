@@ -1,0 +1,15 @@
+{
+  "name": "huss-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "colyseus": "^0.18.0"
+  }
+}
